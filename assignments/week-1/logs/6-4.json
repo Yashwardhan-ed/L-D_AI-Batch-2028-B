@@ -1,0 +1,11 @@
+{
+  "id": "6-4",
+  "path": "/shopping/chat",
+  "body": {
+    "prompt": "Recommend an available 16GB laptop within INR 60,000"
+  },
+  "status": 200,
+  "result": {
+    "response": "Here are the 16GB laptops within INR 60,000 found in our store:\n\n* **ASUS Vivobook** — Price: **INR 55,000** | Stock: **5 available** | RAM: 16GB\n* **Dell Inspiron** — Price: **INR 60,000** | Stock: **Out of stock** | RAM: 16GB\n\n### Recommendation\nI recommend the **ASUS Vivobook** priced at **INR 55,000**. It meets your criteria of having 16GB RAM, stays well within your budget of INR 60,000, and is currently in stock (5 units available)."
+  }
+}

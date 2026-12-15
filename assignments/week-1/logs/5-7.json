@@ -1,0 +1,11 @@
+{
+  "id": "5-7",
+  "path": "/expenses/chat",
+  "body": {
+    "prompt": "How much did I spend on rent?"
+  },
+  "status": 200,
+  "result": {
+    "response": "You haven't spent anything on rent yet, as there are no recorded expenses for that category."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3-outage",
+  "path": "/career/analyze",
+  "body": {
+    "targetRole": "Frontend Developer",
+    "currentSkills": [
+      "React"
+    ],
+    "location": "India",
+    "experienceLevel": "Fresher"
+  },
+  "status": 200,
+  "result": {
+    "response": "External search failed or returned no results. Current market claims cannot be verified."
+  },
+  "simulated": "Tavily outage"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "1-6",
+  "path": "/support/reply",
+  "body": {
+    "customerName": "Demo",
+    "complaint": "Cancel my shipped order.",
+    "tone": "apologetic"
+  },
+  "status": 200,
+  "result": {
+    "response": "Dear Demo,\n\nI am so sorry, but we are unable to cancel your order because it has already been shipped. \n\nIf there is anything else regarding our policies that we can help you with, please feel free to reach out to support."
+  }
+}

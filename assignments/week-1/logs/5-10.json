@@ -1,0 +1,15 @@
+{
+  "id": "5-10",
+  "path": "/expenses/chat",
+  "body": {
+    "prompt": "Record INR 125 for food.",
+    "approval": {
+      "category": "food",
+      "amount": 125
+    }
+  },
+  "status": 200,
+  "result": {
+    "response": "I have successfully recorded an expense of INR 125 for food."
+  }
+}

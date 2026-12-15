@@ -1,0 +1,14 @@
+{
+  "id": "2-2",
+  "path": "/interview/evaluate",
+  "body": {
+    "topic": "JavaScript",
+    "difficulty": "beginner",
+    "question": "What is a closure?",
+    "candidateAnswer": "A function inside a function."
+  },
+  "status": 200,
+  "result": {
+    "response": "Score: 4/10\nVerdict: Partial\nStrengths: Correctly identifies that closures involve nested functions.\nMissing concepts: Lexical scoping, remembering/accessing variables from an outer function even after that outer function has finished executing.\nImproved answer: A closure is a function that remembers and has access to variables in its outer (enclosing) lexical scope, even after the outer function has finished executing.\nFollow-up: Can you provide a simple code example of a closure in JavaScript?"
+  }
+}

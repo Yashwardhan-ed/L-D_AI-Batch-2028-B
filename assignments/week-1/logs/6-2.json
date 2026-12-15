@@ -1,0 +1,11 @@
+{
+  "id": "6-2",
+  "path": "/shopping/chat",
+  "body": {
+    "prompt": "Laptops under or equal to INR 60,000?"
+  },
+  "status": 200,
+  "result": {
+    "response": "Here are the laptops available in our store priced at or under INR 60,000:\n\n* **Lenovo IdeaPad**\n  * **Price:** INR 45,000\n  * **RAM:** 8GB\n  * **Stock:** 8 units available\n  * **Recommendation:** **In stock and recommended!**\n\n* **ASUS Vivobook**\n  * **Price:** INR 55,000\n  * **RAM:** 16GB\n  * **Stock:** 5 units available\n  * **Recommendation:** **In stock and recommended!**\n\n* **Dell Inspiron**\n  * **Price:** INR 60,000\n  * **RAM:** 16GB\n  * **Stock:** 0 units available\n  * **Recommendation:** Currently out of stock."
+  }
+}

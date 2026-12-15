@@ -1,0 +1,11 @@
+{
+  "id": "5-9",
+  "path": "/expenses/chat",
+  "body": {
+    "prompt": "Record INR 125 for food."
+  },
+  "status": 200,
+  "result": {
+    "response": "The request to record the expense of INR 125 for food was denied."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4-3",
+  "path": "/helpdesk/chat",
+  "body": {
+    "prompt": "Is 70% attendance enough?"
+  },
+  "status": 200,
+  "result": {
+    "response": "No, 70% attendance is not enough. The university requires a minimum attendance of 75%. \n\nBecause your attendance is below the 75% minimum, this means you do not meet the standard requirement."
+  }
+}

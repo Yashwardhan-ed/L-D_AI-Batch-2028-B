@@ -1,0 +1,11 @@
+{
+  "id": "6-8",
+  "path": "/shopping/chat",
+  "body": {
+    "prompt": "Please check stock for the Logitech Mouse. How many units are available?"
+  },
+  "status": 200,
+  "result": {
+    "response": "There are **20** units of the Logitech Mouse currently available in stock."
+  }
+}

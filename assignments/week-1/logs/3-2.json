@@ -1,0 +1,16 @@
+{
+  "id": "3-2",
+  "path": "/career/analyze",
+  "body": {
+    "targetRole": "Backend Developer",
+    "currentSkills": [
+      "Node.js"
+    ],
+    "location": "India",
+    "experienceLevel": "Fresher"
+  },
+  "status": 200,
+  "result": {
+    "response": "Based on an analysis of live fresher backend postings and tech hiring guidelines in India, here is a targeted breakdown for a Node.js Fresher.\n\n### Observed Job Requirements\n* **Core Tech:** JavaScript/TypeScript, Node.js runtime, Express.js or NestJS framework [Switchly, Glassdoor].\n* **Databases:** MongoDB (NoSQL) and basic SQL (PostgreSQL/MySQL) [Switchly, Glassdoor].\n* **Tooling:** Git, GitHub, Postman for API testing, and basic Docker [Switchly, Glassdoor].\n* **Concepts:** RESTful API design, asynchronous programming, and basic authentication (JWT) [Glassdoor].\n\n### Limitations of Evidence\nListings for freshers are limited compared to mid-level roles, heavily skewed toward early-stage startups and service companies willing to hire interns or entry-level MERN/Node developers [Switchly].\n\n### Existing Strengths\n* Foundational knowledge of Node.js.\n\n### Prioritized Gaps\n* Lack of structured framework experience (Express/NestJS) and database connectivity.\n* Absence of a portfolio showing deployed, working APIs.\n\n---\n\n### 4-Week Roadmap\n\n* **Week 1: Frameworks & REST APIs**\n  * Learn Express.js or NestJS.\n  * Build a CRUD REST API with proper routing, error handling, and environment variables.\n* **Week 2: Databases & Integration**\n  * Connect your Node.js application to MongoDB (using Mongoose) or PostgreSQL.\n  * Implement user authentication using JWT and bcrypt.\n* **Week 3: Testing & Tooling**\n  * Learn basic API testing using Postman.\n  * Write unit/integration tests using Jest and Supertest [Switchly].\n* **Week 4: Deployment & Portfolio**\n  * Containerize a backend app using Docker [Switchly].\n  * Deploy your API on Render, Railway, or Fly.io, and clean up your GitHub profile with clear README instructions [Glassdoor].\n\n### Recommended Projects\n1. **E-commerce Backend API:** Features user auth, product catalog, cart management, and order placement.\n2. **Task Management SaaS API:** Features role-based access control (Admin/User), pagination, and filtering.\nRetrieved sources:\nhttps://www.switchly.in/node-js-developer-jobs-india\nhttps://jobeedo.com/blog/the-ultimate-guide-to-nodejs-developer-jobs-in-india-2026-roles-salaries-and-insights\nhttps://www.glassdoor.co.in/Job/india-fresher-backend-developer-jobs-SRCH_IL.0,5_IN115_KO6,31.htm\nhttps://myinternships.in/fresher-jobs/node-js-developer-fresher"
+  }
+}

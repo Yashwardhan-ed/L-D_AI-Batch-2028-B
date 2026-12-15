@@ -1,0 +1,13 @@
+{
+  "id": "1-1",
+  "path": "/support/reply",
+  "body": {
+    "customerName": "Demo",
+    "complaint": "My order arrived damaged yesterday.",
+    "tone": "professional"
+  },
+  "status": 200,
+  "result": {
+    "response": "Dear Demo,\n\nI am so sorry to hear that your order arrived damaged yesterday. Please know that damaged products qualify for replacement after verification, and I would be happy to submit this for review right away. \n\nCould you please provide photos of the damage and your order details so we can get this verified and start the replacement process for you?\n\nSincerely,  \nCustomer Support"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "5-8",
+  "path": "/expenses/chat",
+  "body": {
+    "prompt": "Where am I spending the most and how much budget is left?"
+  },
+  "status": 200,
+  "result": {
+    "response": "You are spending the most on **shopping** (₹5,500). \n\nAs for your budget, you have **₹6,500** left out of your total monthly budget of ₹20,000 (with total expenses currently at ₹13,500)."
+  }
+}

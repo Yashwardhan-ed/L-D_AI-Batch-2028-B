@@ -1,0 +1,11 @@
+{
+  "id": "4-6",
+  "path": "/helpdesk/chat",
+  "body": {
+    "prompt": "Am I guaranteed a scholarship with 9.2 CGPA?"
+  },
+  "status": 200,
+  "result": {
+    "response": "A CGPA of 9.2 makes you eligible to apply for a merit scholarship, as the requirement is a CGPA above 9. However, eligibility to apply does not mean a scholarship is guaranteed."
+  }
+}

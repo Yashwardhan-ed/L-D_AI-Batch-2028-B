@@ -1,0 +1,11 @@
+{
+  "id": "6-5",
+  "path": "/shopping/chat",
+  "body": {
+    "prompt": "Compare ASUS Vivobook with online prices in India"
+  },
+  "status": 200,
+  "result": {
+    "response": "Here is the comparison between the **ASUS Vivobook** available in our store and the prices found across online platforms in India.\n\n### **Our Store Stock & Pricing**\n* **Product Name:** ASUS Vivobook\n* **Category:** Laptop\n* **RAM:** 16GB\n* **Price:** ₹55,000\n* **Stock:** 5 units available (In Stock)\n\n---\n\n### **Online Market Prices in India**\nOnline pricing for the ASUS Vivobook varies depending on the specific configuration, screen size (e.g., Vivobook 15 or Vivobook 16), processor generation, and release year:\n\n1. **Standard Configurations (e.g., Vivobook 16 / Vivobook 15 with Core i5, 16GB RAM, 512GB SSD):**\n   * **Flipkart:** ~₹51,199 ([todayprice.co.in](https://www.todayprice.co.in/asus-vivobook-16-i5-16-gb-512-gb-price))\n   * **Amazon:** ~₹51,799 ([todayprice.co.in](https://www.todayprice.co.in/asus-vivobook-16-i5-16-gb-512-gb-price))\n   * **Croma / JioMart:** ~₹53,699 ([todayprice.co.in](https://www.todayprice.co.in/asus-vivobook-16-i5-16-gb-512-gb-price))\n   * **Vijay Sales:** ~₹52,899 ([todayprice.co.in](https://www.todayprice.co.in/asus-vivobook-16-i5-16-gb-512-gb-price))\n\n2. **Special / Flagship Models (e.g., Vivobook 15 2026 Core 5 Series 3 edition):**\n   * High-end or newly launched configurations feature higher pricing, such as the ASUS Vivobook 15 (2026) model listed online for around ₹1,07,990 (MRP ₹1,59,990) on Amazon and Flipkart ([telecomtalk.info](https://telecomtalk.info/asus-vivobook-15-2026-launched-in-india/1009377)).\n\n---\n\n### **Recommendation**\n* **Distinction & Configuration Differences:** External e-commerce platforms offer a wide variety of specific Vivobook sub-models (ranging from budget i3/i5 variants to premium OLED or newer 2026 Core 5 configurations), which accounts for the price differences. \n* **Recommendation:** Our store offers the **ASUS Vivobook** with **16GB RAM** for **₹55,000**, which sits competitively right alongside major online retail pricing (ranging from ~₹51,000 to ₹54,000 for similar mainstream configurations) while offering immediate local stock availability."
+  }
+}

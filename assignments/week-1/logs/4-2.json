@@ -1,0 +1,11 @@
+{
+  "id": "4-2",
+  "path": "/helpdesk/chat",
+  "body": {
+    "prompt": "When must I pay fees?"
+  },
+  "status": 200,
+  "result": {
+    "response": "The semester fee payment deadline is December 5."
+  }
+}

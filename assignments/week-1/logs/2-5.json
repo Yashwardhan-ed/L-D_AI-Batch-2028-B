@@ -1,0 +1,17 @@
+{
+  "id": "2-5",
+  "path": "/interview/evaluate",
+  "body": {
+    "topic": "JavaScript",
+    "difficulty": "beginner",
+    "question": "What is a closure?",
+    "candidateAnswer": ""
+  },
+  "status": 400,
+  "result": {
+    "error": "Invalid request",
+    "fields": [
+      "candidateAnswer"
+    ]
+  }
+}

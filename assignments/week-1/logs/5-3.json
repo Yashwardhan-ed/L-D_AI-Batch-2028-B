@@ -1,0 +1,11 @@
+{
+  "id": "5-3",
+  "path": "/expenses/chat",
+  "body": {
+    "prompt": "Which category is highest?"
+  },
+  "status": 200,
+  "result": {
+    "response": "The highest category is shopping, with a total of ₹5,500."
+  }
+}

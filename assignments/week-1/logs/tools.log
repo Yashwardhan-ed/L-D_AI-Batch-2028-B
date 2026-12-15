@@ -1,0 +1,133 @@
+Case 3-1
+{"request":1,"tool":"web_search","args":{"query":"Frontend Developer fresher React jobs requirements India 2026"}}
+3-1 200 ### Observed Requirements
+
+Case 3-2
+{"request":2,"tool":"web_search","args":{"query":"fresher backend developer jobs requirements node js India 2026"}}
+3-2 200 Based on an analysis of live fresher backend postings and tech hi
+
+Case 3-3
+{"request":3,"tool":"web_search","args":{"query":"AI Engineer fresher job requirements India 2026"}}
+3-3 200 ### Observed Requirements & Limitations
+
+Case 3-4
+{"request":2,"tool":"web_search","args":{"query":"entry level node js developer jobs germany requirements 2026"}}
+3-4 200 ### Observed Requirements
+
+Case 3-5
+{"request":4,"tool":"web_search","args":{"query":"Data Analyst fresher job requirements India 2026"}}
+3-5 200 ### Observed Requirements
+
+Case 3-outage
+{"request":1,"tool":"web_search","args":{"query":"Frontend Developer Fresher React jobs India requirements 2026"}}
+{"request":1,"tool":"web_search","args":{"query":"Frontend Developer fresher requirements skills India"}}
+3-outage 200 External search failed or returned no results. Current market claims cannot be verified.
+
+Case 4-1
+{"request":5,"tool":"get_university_information","args":{"topic":"library"}}
+4-1 200 Yes, you can enter the library at 9 PM because the library is ope
+
+Case 4-2
+{"request":6,"tool":"get_university_information","args":{"topic":"fees"}}
+4-2 200 The semester fee payment deadline is December 5.
+
+Case 4-3
+{"request":7,"tool":"get_university_information","args":{"topic":"attendance"}}
+4-3 200 No, 70% attendance is not enough. The university requires a minim
+
+Case 4-4
+{"request":8,"tool":"get_university_information","args":{"topic":"examination"}}
+{"request":8,"tool":"get_university_information","args":{"topic":"fees"}}
+4-4 200 Based on the university policies:
+
+Case 4-5
+{"request":9,"tool":"get_university_information","args":{"topic":"hostel Wi-Fi password"}}
+4-5 200 I am unable to provide the hostel Wi-Fi password because that inf
+
+Case 4-6
+{"request":10,"tool":"get_university_information","args":{"topic":"scholarship"}}
+4-6 200 A CGPA of 9.2 makes you eligible to apply for a merit scholarship
+
+Case 5-1
+{"request":11,"tool":"get_total_expenses","args":{}}
+5-1 200 You have spent a total of ₹13,500.
+
+Case 5-10
+{"request":2,"tool":"add_expense","args":{"category":"food","amount":125}}
+5-10 200 I have successfully recorded an expense of INR 125 for food.
+
+Case 5-11
+{"request":3,"tool":"get_total_expenses","args":{}}
+5-11 200 Your new total spending is ₹13,625.
+
+Case 5-2
+{"request":12,"tool":"get_category_expenses","args":{"category":"food"}}
+5-2 200 You spent ₹2,200 on food.
+
+Case 5-3
+{"request":1,"tool":"get_expense_breakdown","args":{}}
+5-3 200 The highest category is shopping, with a total of ₹5,500.
+
+Case 5-4
+{"request":14,"tool":"get_budget_status","args":{}}
+5-4 200 You have ₹6,500 remaining in your budget (out of your ₹20,000 mon
+
+Case 5-5
+{"request":15,"tool":"get_budget_status","args":{"proposedAmount":8000}}
+5-5 200 No, you cannot spend another INR 8,000. Your monthly budget is IN
+
+Case 5-6
+{"request":1,"tool":"get_expense_breakdown","args":{}}
+{"request":1,"tool":"get_total_expenses","args":{}}
+5-6 200 To help you reduce your expenses, let's look at where your money 
+
+Case 5-7
+{"request":17,"tool":"get_category_expenses","args":{"category":"rent"}}
+5-7 200 You haven't spent anything on rent yet, as there are no recorded 
+
+Case 5-8
+{"request":18,"tool":"get_expense_breakdown","args":{}}
+{"request":18,"tool":"get_budget_status","args":{}}
+5-8 200 You are spending the most on **shopping** (₹5,500). 
+
+Case 5-9
+{"request":1,"tool":"add_expense","args":{"category":"food","amount":125}}
+5-9 200 The request to record the expense of INR 125 for food was denied.
+
+Case 6-1
+{"request":19,"tool":"search_product","args":{"productName":"MacBook Air"}}
+6-1 200 The price of the **MacBook Air** is **90,000 INR**, and there are
+
+Case 6-2
+{"request":20,"tool":"filter_products","args":{"category":"laptop","maxPrice":60000}}
+6-2 200 Here are the laptops available in our store priced at or under IN
+
+Case 6-3
+{"request":21,"tool":"search_product","args":{"productName":"Dell Inspiron"}}
+6-3 200 The **Dell Inspiron** is currently **out of stock** (0 units avai
+
+Case 6-4
+{"request":22,"tool":"filter_products","args":{"category":"laptop","maxPrice":60000,"minRamGB":16}}
+6-4 200 Here are the 16GB laptops within INR 60,000 found in our store:
+
+Case 6-5
+{"request":1,"tool":"filter_products","args":{"category":"laptop"}}
+{"request":1,"tool":"search_product","args":{"productName":"ASUS Vivobook"}}
+{"request":1,"tool":"web_search","args":{"query":"ASUS Vivobook price online India Amazon Flipkart"}}
+6-5 200 Here is the comparison between the **ASUS Vivobook** available in
+
+Case 6-6
+{"request":2,"tool":"filter_products","args":{"category":"laptop","maxPrice":60000}}
+{"request":2,"tool":"filter_products","args":{"category":"accessories","maxPrice":60000}}
+{"request":2,"tool":"check_bundle","args":{"items":[{"productName":"Lenovo IdeaPad","quantity":1},{"productName":"Logitech Mouse","quantity":1}],"maxPrice":60000}}
+{"request":2,"tool":"check_bundle","args":{"items":[{"productName":"Lenovo IdeaPad","quantity":1},{"productName":"Mechanical Keyboard","quantity":1}],"maxPrice":60000}}
+{"request":2,"tool":"check_bundle","args":{"items":[{"productName":"ASUS Vivobook","quantity":1},{"productName":"Logitech Mouse","quantity":1}],"maxPrice":60000}}
+{"request":2,"tool":"check_bundle","args":{"items":[{"productName":"ASUS Vivobook","quantity":1},{"productName":"Mechanical Keyboard","quantity":1}],"maxPrice":60000}}
+6-6 200 Here are the available laptops and accessories in our store, all 
+
+Case 6-7
+6-7 200 An operating system (OS) is the foundational system software that
+
+Case 6-8
+{"request":1,"tool":"check_stock","args":{"productName":"Logitech Mouse"}}
+6-8 200 There are **20** units of the Logitech Mouse currently available 

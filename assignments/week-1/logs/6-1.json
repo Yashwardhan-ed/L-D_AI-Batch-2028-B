@@ -1,0 +1,11 @@
+{
+  "id": "6-1",
+  "path": "/shopping/chat",
+  "body": {
+    "prompt": "Price of MacBook Air?"
+  },
+  "status": 200,
+  "result": {
+    "response": "The price of the **MacBook Air** is **90,000 INR**, and there are currently **3** units in stock."
+  }
+}

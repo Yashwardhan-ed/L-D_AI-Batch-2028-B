@@ -1,0 +1,11 @@
+{
+  "id": "4-5",
+  "path": "/helpdesk/chat",
+  "body": {
+    "prompt": "What is the hostel Wi-Fi password?"
+  },
+  "status": 200,
+  "result": {
+    "response": "I am unable to provide the hostel Wi-Fi password because that information is not available in the university policy database."
+  }
+}

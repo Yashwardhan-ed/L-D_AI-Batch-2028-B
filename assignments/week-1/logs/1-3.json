@@ -1,0 +1,13 @@
+{
+  "id": "1-3",
+  "path": "/support/reply",
+  "body": {
+    "customerName": "Demo",
+    "complaint": "Refund approved two days ago. Where is it?",
+    "tone": "apologetic"
+  },
+  "status": 200,
+  "result": {
+    "response": "Dear Demo,\n\nI am so sorry for the delay and any worry this has caused you regarding your refund. Please rest assured that approved refunds typically take five to seven business days to process back to your original payment method. \n\nIf you do not see the funds in your account after that timeframe, please let us know so we can review this further for you. Thank you for your patience and understanding.\n\nWarm regards,  \nCustomer Support"
+  }
+}

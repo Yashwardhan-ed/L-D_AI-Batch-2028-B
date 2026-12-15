@@ -1,0 +1,11 @@
+{
+  "id": "5-4",
+  "path": "/expenses/chat",
+  "body": {
+    "prompt": "How much budget remains?"
+  },
+  "status": 200,
+  "result": {
+    "response": "You have ₹6,500 remaining in your budget (out of your ₹20,000 monthly budget, with ₹13,500 spent)."
+  }
+}

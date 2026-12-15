@@ -1,0 +1,11 @@
+{
+  "id": "6-7",
+  "path": "/shopping/chat",
+  "body": {
+    "prompt": "What is an operating system?"
+  },
+  "status": 200,
+  "result": {
+    "response": "An operating system (OS) is the foundational system software that manages a computer's hardware and software resources and provides common services for computer programs. \n\nKey functions of an operating system include:\n* **Hardware Management:** It acts as an intermediary between applications and hardware components (such as the CPU, memory, storage devices, and input/output peripherals), allocating resources efficiently.\n* **Process Management:** It handles the execution of programs, scheduling tasks, and managing how CPU time is shared among running processes.\n* **Memory Management:** It controls the computer's primary memory (RAM), allocating and deallocating memory space as needed by different applications.\n* **File System Organization:** It organizes, reads, writes, and protects files and directories stored on disks and other storage media.\n* **User Interface:** It provides either a command-line interface (CLI) or a graphical user interface (GUI) so users can interact with the computer.\n\nCommon examples of operating systems include Microsoft Windows, macOS, Linux, Android, and Apple iOS."
+  }
+}

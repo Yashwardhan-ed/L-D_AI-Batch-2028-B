@@ -1,0 +1,14 @@
+{
+  "id": "2-3",
+  "path": "/interview/evaluate",
+  "body": {
+    "topic": "JavaScript",
+    "difficulty": "beginner",
+    "question": "What is a closure?",
+    "candidateAnswer": "It closes a browser tab."
+  },
+  "status": 200,
+  "result": {
+    "response": "Score: 1/10\nVerdict: Incorrect\nStrengths: None regarding JavaScript.\nMissing concepts: Definition of closure, lexical scoping, function within a function, access to outer variables, state preservation.\nImproved answer: A closure is a JavaScript feature where an inner function has access to the outer (enclosing) function's variables, even after the outer function has finished executing.\nFollow-up: Can you provide a simple code example of a closure in JavaScript?"
+  }
+}

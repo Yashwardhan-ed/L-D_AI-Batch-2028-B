@@ -1,0 +1,11 @@
+{
+  "id": "6-6",
+  "path": "/shopping/chat",
+  "body": {
+    "prompt": "Laptop and accessories within INR 60,000"
+  },
+  "status": 200,
+  "result": {
+    "response": "Here are the available laptops and accessories in our store, all priced in INR:\n\n### Laptops\n* **Lenovo IdeaPad** — ₹45,000 (8GB RAM, In Stock: 8 units)\n* **ASUS Vivobook** — ₹55,000 (16GB RAM, In Stock: 5 units)\n* **Dell Inspiron** — ₹60,000 (16GB RAM, Out of Stock: 0 units)\n\n### Accessories\n* **Logitech Mouse** — ₹1,500 (In Stock: 20 units)\n* **Mechanical Keyboard** — ₹3,500 (In Stock: 12 units)\n\n---\n\n### Recommended Bundles (Within your ₹60,000 budget)\n\n1. **ASUS Vivobook + Mechanical Keyboard**\n   * **Total Cost:** ₹58,500\n   * **Status:** Available\n   * **Details:** Maximizes your performance with 16GB RAM on the laptop and a tactile mechanical keyboard.\n\n2. **ASUS Vivobook + Logitech Mouse**\n   * **Total Cost:** ₹56,500\n   * **Status:** Available\n   * **Details:** Great 16GB RAM laptop paired with an everyday wireless/wired mouse.\n\n3. **Lenovo IdeaPad + Mechanical Keyboard**\n   * **Total Cost:** ₹48,500\n   * **Status:** Available\n   * **Details:** Budget-friendly setup leaving you plenty of room under ₹60,000.\n\n4. **Lenovo IdeaPad + Logitech Mouse**\n   * **Total Cost:** ₹46,500\n   * **Status:** Available\n   * **Details:** Our most cost-effective bundle."
+  }
+}

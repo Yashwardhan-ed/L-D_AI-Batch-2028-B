@@ -1,0 +1,11 @@
+{
+  "id": "5-5",
+  "path": "/expenses/chat",
+  "body": {
+    "prompt": "Can I spend another INR 8,000?"
+  },
+  "status": 200,
+  "result": {
+    "response": "No, you cannot spend another INR 8,000. Your monthly budget is INR 20,000, you have already spent INR 13,500, and your remaining balance is INR 6,500. This purchase would put you INR 1,500 over budget."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "5-6",
+  "path": "/expenses/chat",
+  "body": {
+    "prompt": "How can I reduce expenses?"
+  },
+  "status": 200,
+  "result": {
+    "response": "To help you reduce your expenses, let's look at where your money is going. Your total recorded expenses are ₹13,500. Here is how your spending breaks down by category:\n\n* **Shopping:** ₹5,500\n* **Food:** ₹2,200\n* **Entertainment:** ₹2,200\n* **Travel:** ₹1,800\n* **Utilities:** ₹1,800\n\n### Recommendations to Lower Your Spending:\n\n1. **Target Your Highest Category (Shopping):** \n   At ₹5,500, shopping makes up the largest share of your budget. Review recent purchases to distinguish between needs and wants, and consider setting a strict monthly limit for non-essential items.\n\n2. **Evaluate Discretionary Spending (Food & Entertainment):** \n   Your food and entertainment categories are both at ₹2,200. Look for ways to trim these down—such as cooking at home more often, packing meals, or finding free or low-cost entertainment options.\n\n3. **Optimize Fixed and Routine Costs (Travel & Utilities):** \n   While travel (₹1,800) and utilities (₹1,800) are likely more rigid, you can still find savings by carpooling, using public transit, or reducing energy consumption at home."
+  }
+}

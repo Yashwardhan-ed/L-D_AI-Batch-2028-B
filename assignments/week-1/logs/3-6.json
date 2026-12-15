@@ -1,0 +1,17 @@
+{
+  "id": "3-6",
+  "path": "/career/analyze",
+  "body": {
+    "targetRole": "",
+    "currentSkills": [],
+    "location": "India",
+    "experienceLevel": "Fresher"
+  },
+  "status": 400,
+  "result": {
+    "error": "Invalid request",
+    "fields": [
+      "targetRole"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "5-1",
+  "path": "/expenses/chat",
+  "body": {
+    "prompt": "How much have I spent?"
+  },
+  "status": 200,
+  "result": {
+    "response": "You have spent a total of ₹13,500."
+  }
+}

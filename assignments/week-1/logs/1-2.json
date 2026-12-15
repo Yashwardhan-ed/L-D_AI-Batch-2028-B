@@ -1,0 +1,13 @@
+{
+  "id": "1-2",
+  "path": "/support/reply",
+  "body": {
+    "customerName": "Demo",
+    "complaint": "Can I return an item delivered 15 days ago?",
+    "tone": "friendly"
+  },
+  "status": 200,
+  "result": {
+    "response": "Hi Demo, \n\nReturns are accepted within seven days of delivery. For this request, please contact support for review."
+  }
+}

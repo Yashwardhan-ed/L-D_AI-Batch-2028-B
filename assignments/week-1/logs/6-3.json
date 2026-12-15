@@ -1,0 +1,11 @@
+{
+  "id": "6-3",
+  "path": "/shopping/chat",
+  "body": {
+    "prompt": "Is Dell Inspiron available?"
+  },
+  "status": 200,
+  "result": {
+    "response": "The **Dell Inspiron** is currently **out of stock** (0 units available) at a price of **₹60,000**. \n\nSince it is unavailable, I would recommend checking out other laptops we have in stock. Would you like me to show you some available alternatives?"
+  }
+}

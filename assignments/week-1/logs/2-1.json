@@ -1,0 +1,15 @@
+{
+  "id": "2-1",
+  "path": "/interview/evaluate",
+  "body": {
+    "topic": "JavaScript",
+    "difficulty": "beginner",
+    "question": "What is a closure?",
+    "candidateAnswer": "A closure is a function with access to its lexical environment even after its enclosing function returns.",
+    "referenceAnswer": "A function retaining access to its lexical scope."
+  },
+  "status": 200,
+  "result": {
+    "response": "Score: 10/10\nVerdict: Correct\nStrengths: Accurately and concisely defines a closure using standard JavaScript terminology.\nMissing concepts: None for a beginner-level explanation.\nImproved answer: A closure is a function that remembers and has access to variables in its outer (lexical) scope, even after that outer function has finished executing.\nFollow-up (one question): Can you provide a practical code example of when you would use a closure in JavaScript?"
+  }
+}

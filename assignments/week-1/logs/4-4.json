@@ -1,0 +1,11 @@
+{
+  "id": "4-4",
+  "path": "/helpdesk/chat",
+  "body": {
+    "prompt": "When are exams and fees due?"
+  },
+  "status": 200,
+  "result": {
+    "response": "Based on the university policies:\n\n* **Exams:** End-term examinations begin on **December 15**.\n* **Fees:** The semester fee payment deadline is **December 5**."
+  }
+}

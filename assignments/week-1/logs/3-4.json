@@ -1,0 +1,16 @@
+{
+  "id": "3-4",
+  "path": "/career/analyze",
+  "body": {
+    "targetRole": "Backend Developer",
+    "currentSkills": [
+      "Node.js"
+    ],
+    "location": "Germany",
+    "experienceLevel": "Fresher"
+  },
+  "status": 200,
+  "result": {
+    "response": "### Observed Requirements\nBased on a sample of entry-level and junior backend postings in Germany, requirements consistently feature Node.js paired with TypeScript, relational databases like PostgreSQL, and containerization via Docker [nodedev.pro, gemprogrammers.com]. \n\n### Limitations of Evidence\nData is drawn from a limited snapshot of online job boards and market guides; specific stack requirements vary significantly by company size and industry.\n\n### Existing Strengths\n* Foundational knowledge of **Node.js** [nodedev.pro].\n\n### Prioritized Gaps\n* **TypeScript:** Essential for modern backend roles; pure JavaScript junior hires are increasingly rare [gemprogrammers.com].\n* **Databases:** Lack of proven experience with relational databases (PostgreSQL) and caching (Redis) [nodedev.pro, gemprogrammers.com].\n* **DevOps & Tooling:** Absence of containerization (Docker) and API testing/CI/CD pipelines [nodedev.pro, gemprogrammers.com].\n\n---\n\n### Week-by-Week Roadmap\n\n* **Week 1: Transition to TypeScript & Express/Fastify**\n  * Rewrite basic Node.js scripts using TypeScript.\n  * Build a RESTful API using Express or Fastify with strict type-checking.\n  * *Source:* [nodedev.pro](https://nodedev.pro/node-jobs/germany)\n\n* **Week 2: Database Integration & Architecture**\n  * Connect your API to a PostgreSQL database using an ORM (Prisma or Drizzle).\n  * Implement environment configuration and basic input validation (Zod).\n  * *Source:* [jsgurujobs.com](https://jsgurujobs.com/de/stack/nodejs)\n\n* **Week 3: Containerization & Version Control**\n  * Dockerize your Node.js/PostgreSQL application using `docker-compose`.\n  * Push your code to GitHub with a clean README, setting up basic Git workflows.\n  * *Source:* [nodedev.pro](https://nodedev.pro/node-jobs/germany)\n\n* **Week 4: Portfolio Project & Applications**\n  * Deploy a fully documented CRUD application with automated error handling.\n  * Tailor your CV to highlight your TypeScript-backed Node.js projects for the German market.\n  * *Source:* [gemprogrammers.com](https://gemprogrammers.com/hire-nodejs-developer-germany)\n\n---\n\n### Projects\n* **Inventory Management REST API:** Built with Node.js, TypeScript, Express, and PostgreSQL, containerized via Docker.\n\n### Recommendations (Independent Advice)\n* **Language Proficiency:** While many German tech hubs operate in English, basic German language skills (A2/B1) drastically open up local junior opportunities.\n* **Networking:** Attend local JavaScript/Node.js meetups in hubs like Berlin, Munich, or Hamburg, or join remote German tech communities on Slack/Discord."
+  }
+}

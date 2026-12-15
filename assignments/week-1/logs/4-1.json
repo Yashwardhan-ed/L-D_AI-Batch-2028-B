@@ -1,0 +1,11 @@
+{
+  "id": "4-1",
+  "path": "/helpdesk/chat",
+  "body": {
+    "prompt": "Can I enter the library at 9 PM?"
+  },
+  "status": 200,
+  "result": {
+    "response": "Yes, you can enter the library at 9 PM because the library is open from 8 AM to 10 PM."
+  }
+}

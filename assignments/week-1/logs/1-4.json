@@ -1,0 +1,16 @@
+{
+  "id": "1-4",
+  "path": "/support/reply",
+  "body": {
+    "customerName": "Demo",
+    "complaint": "",
+    "tone": "professional"
+  },
+  "status": 400,
+  "result": {
+    "error": "Invalid request",
+    "fields": [
+      "complaint"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3-5",
+  "path": "/career/analyze",
+  "body": {
+    "targetRole": "Data Analyst",
+    "currentSkills": [
+      "SQL"
+    ],
+    "location": "India",
+    "experienceLevel": "Fresher",
+    "weeksAvailable": 2
+  },
+  "status": 200,
+  "result": {
+    "response": "### Observed Requirements\nRecent Indian fresher Data Analyst job descriptions (e.g., NTT Data, Glassdoor listings) show a heavy reliance on a core technical stack: **SQL**, **Excel**, **Python** (Pandas/NumPy), and a visualization tool like **Power BI** or **Tableau** [Glassdoor, Placement Officer]. \n\n### Limitations of Evidence\nThese requirements stem from a limited sample of current digital job postings and may not capture hyper-specific industry verticals or non-tech sector variations.\n\n### Existing Strengths\n* Foundational grasp of **SQL** (joins, aggregations), which is universally cited as a mandatory filter for entry-level screening.\n\n### Prioritized Gaps\n* **Visualization/BI Tool:** Lack of Power BI or Tableau experience for building dashboards.\n* **Programming:** Absence of Python (Pandas/NumPy) for data cleaning and manipulation.\n* **Portfolio:** Lack of end-to-end projects demonstrating transformation and storytelling.\n\n---\n\n### Two-Week Roadmap\n\n* **Week 1: BI Visualization & Advanced SQL**\n  * *Days 1–3:* Master Microsoft Excel (VLOOKUP, Pivot Tables) and download Power BI Desktop. Learn to connect local datasets and build basic KPI cards and bar charts.\n  * *Days 4–7:* Bridge your SQL skills into real-world business scenarios (window functions, subqueries) using platforms like LeetCode or HackerRank.\n* **Week 2: Python Basics & Portfolio Build**\n  * *Days 8–10:* Learn basic Python data manipulation (Pandas, cleaning missing values, grouping).\n  * *Days 11–14:* Build 1 comprehensive portfolio project (e.g., analyzing an e-commerce dataset using SQL + Power BI), publish it to GitHub, and update your resume.\n\n---\n\n### Projects\n* **E-Commerce Sales Dashboard:** Import a raw retail CSV into SQL, clean it, query monthly trends, and plug it into Power BI to display regional revenue breakdowns.\n\n### Recommendations (Separate Guidance)\n* **Recommendation:** Optimize your resume specifically for automated keyword ATS filters by explicitly spelling out tools (SQL, Power BI, Excel) rather than just listing soft skills.\nRetrieved sources:\nhttps://www.glassdoor.co.in/Job/india-data-analyst-bca-fresher-jobs-SRCH_IL.0,5_IN115_KO6,30.htm\nhttps://fastapply.co/in/data-analyst-jobs-for-freshers\nhttps://www.placement-officer.com/2026/02/ntt-data-fresher-job-openings-2026-data.html\nhttps://blog.fastapply.co/data-analyst-jobs-for-freshers-2026"
+  }
+}
